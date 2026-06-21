@@ -1,0 +1,6 @@
+@FootballAnalysis.Players.WebAPI_HostAddress = http://localhost:5048
+
+GET {{FootballAnalysis.Players.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
